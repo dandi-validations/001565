@@ -1,0 +1,79 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-18 13:20:38,673 [    INFO] Validating 50 files
+2026-12-18 13:20:48,612 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:20:48,900 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:20:49,043 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:20:49,272 [    INFO] [1/50] sub-sub-20/sub-sub-20_ses-20250831T190821_ophys.nwb: OK
+2026-12-18 13:20:49,602 [    INFO] [2/50] sub-sub-20/sub-sub-20_ses-20250831T190822_ophys.nwb: OK
+2026-12-18 13:20:49,715 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:20:49,719 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:20:49,796 [    INFO] [3/50] sub-sub-14/sub-sub-14_ses-20250831T190912_ophys.nwb: OK
+2026-12-18 13:20:49,858 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:20:49,870 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:20:49,998 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:20:50,366 [    INFO] [4/50] sub-sub-14/sub-sub-14_ses-20250831T190911_ophys.nwb: OK
+2026-12-18 13:20:50,459 [    INFO] [5/50] sub-sub-25/sub-sub-25_ses-20250831T190833_ophys.nwb: OK
+2026-12-18 13:20:50,594 [    INFO] [6/50] sub-sub-32/sub-sub-32_ses-20250831T190850_ophys.nwb: OK
+2026-12-18 13:20:50,650 [    INFO] [7/50] sub-sub-32/sub-sub-32_ses-20250831T190849_ophys.nwb: OK
+2026-12-18 13:20:50,707 [    INFO] [8/50] sub-sub-09/sub-sub-09_ses-20250831T190904_ophys.nwb: OK
+2026-12-18 13:20:51,845 [    INFO] [9/50] sub-sub-02/sub-sub-02_ses-20250831T190854_ophys.nwb: OK
+2026-12-18 13:20:52,034 [    INFO] [10/50] sub-sub-04/sub-sub-04_ses-20250831T190857_ophys.nwb: OK
+2026-12-18 13:20:52,425 [    INFO] [11/50] sub-sub-12/sub-sub-12_ses-20250831T190910_ophys.nwb: OK
+2026-12-18 13:20:52,993 [    INFO] [12/50] sub-sub-16/sub-sub-16_ses-20250831T190816_ophys.nwb: OK
+2026-12-18 13:20:53,108 [    INFO] [13/50] sub-sub-16/sub-sub-16_ses-20250831T190814_ophys.nwb: OK
+2026-12-18 13:20:53,185 [    INFO] [14/50] sub-sub-05/sub-sub-05_ses-20250831T190858_ophys.nwb: OK
+2026-12-18 13:20:53,473 [    INFO] [15/50] sub-sub-24/sub-sub-24_ses-20250831T190830_ophys.nwb: OK
+2026-12-18 13:20:53,521 [    INFO] [16/50] sub-sub-31/sub-sub-31_ses-20250831T190848_ophys.nwb: OK
+2026-12-18 13:20:54,585 [    INFO] [17/50] sub-sub-24/sub-sub-24_ses-20250831T190831_ophys.nwb: OK
+2026-12-18 13:20:54,667 [    INFO] [18/50] sub-sub-28/sub-sub-28_ses-20250831T190840_ophys.nwb: OK
+2026-12-18 13:20:55,089 [    INFO] [19/50] sub-sub-13/sub-sub-13_ses-20250831T190910_ophys.nwb: OK
+2026-12-18 13:20:55,622 [    INFO] [20/50] sub-sub-15/sub-sub-15_ses-20250831T190813_ophys.nwb: OK
+2026-12-18 13:20:55,781 [    INFO] [21/50] sub-sub-30/sub-sub-30_ses-20250831T190845_ophys.nwb: OK
+2026-12-18 13:20:55,891 [    INFO] [22/50] sub-sub-30/sub-sub-30_ses-20250831T190846_ophys.nwb: OK
+2026-12-18 13:20:56,092 [    INFO] [23/50] sub-sub-27/sub-sub-27_ses-20250831T190839_ophys.nwb: OK
+2026-12-18 13:20:56,173 [    INFO] [24/50] sub-sub-27/sub-sub-27_ses-20250831T190837_ophys.nwb: OK
+2026-12-18 13:20:57,256 [    INFO] [25/50] sub-sub-17/sub-sub-17_ses-20250831T190817_ophys.nwb: OK
+2026-12-18 13:20:57,476 [    INFO] [26/50] sub-sub-22/sub-sub-22_ses-20250831T190827_ophys.nwb: OK
+2026-12-18 13:20:57,609 [    INFO] [27/50] sub-sub-10/sub-sub-10_ses-20250831T190905_ophys.nwb: OK
+2026-12-18 13:20:58,102 [    INFO] [28/50] sub-sub-10/sub-sub-10_ses-20250831T190906_ophys.nwb: OK
+2026-12-18 13:20:58,495 [    INFO] [29/50] sub-sub-18/sub-sub-18_ses-20250831T190818_ophys.nwb: OK
+2026-12-18 13:20:58,605 [    INFO] [30/50] sub-sub-07/sub-sub-07_ses-20250831T190901_ophys.nwb: OK
+2026-12-18 13:20:58,619 [    INFO] [31/50] sub-sub-07/sub-sub-07_ses-20250831T190902_ophys.nwb: OK
+2026-12-18 13:20:58,801 [    INFO] [32/50] sub-sub-01/sub-sub-01_ses-20250831T190853_ophys.nwb: OK
+2026-12-18 13:20:59,814 [    INFO] [33/50] sub-sub-01/sub-sub-01_ses-20250831T190851_ophys.nwb: OK
+2026-12-18 13:21:00,296 [    INFO] [34/50] sub-sub-29/sub-sub-29_ses-20250831T190844_ophys.nwb: OK
+2026-12-18 13:21:00,337 [    INFO] [35/50] sub-sub-29/sub-sub-29_ses-20250831T190843_ophys.nwb: OK
+2026-12-18 13:21:00,629 [    INFO] [36/50] sub-sub-29/sub-sub-29_ses-20250831T190841_ophys.nwb: OK
+2026-12-18 13:21:01,474 [    INFO] [37/50] sub-sub-06/sub-sub-06_ses-20250831T190859_ophys.nwb: OK
+2026-12-18 13:21:01,583 [    INFO] [38/50] sub-sub-19/sub-sub-19_ses-20250831T190820_ophys.nwb: OK
+2026-12-18 13:21:01,587 [    INFO] [39/50] sub-sub-06/sub-sub-06_ses-20250831T190900_ophys.nwb: OK
+2026-12-18 13:21:01,693 [    INFO] [40/50] sub-sub-26/sub-sub-26_ses-20250831T190834_ophys.nwb: OK
+2026-12-18 13:21:02,410 [    INFO] [41/50] sub-sub-23/sub-sub-23_ses-20250831T190829_ophys.nwb: OK
+2026-12-18 13:21:02,819 [    INFO] [42/50] sub-sub-23/sub-sub-23_ses-20250831T190828_ophys.nwb: OK
+2026-12-18 13:21:03,230 [    INFO] [43/50] sub-sub-11/sub-sub-11_ses-20250831T190907_ophys.nwb: OK
+2026-12-18 13:21:03,399 [    INFO] [44/50] sub-sub-11/sub-sub-11_ses-20250831T190908_ophys.nwb: OK
+2026-12-18 13:21:03,889 [    INFO] [45/50] sub-sub-21/sub-sub-21_ses-20250831T190825_ophys.nwb: OK
+2026-12-18 13:21:04,026 [    INFO] [46/50] sub-sub-21/sub-sub-21_ses-20250831T190826_ophys.nwb: OK
+2026-12-18 13:21:04,152 [    INFO] [47/50] sub-sub-21/sub-sub-21_ses-20250831T190824_ophys.nwb: OK
+2026-12-18 13:21:04,266 [    INFO] [48/50] sub-sub-03/sub-sub-03_ses-20250831T190856_ophys.nwb: OK
+2026-12-18 13:21:04,804 [    INFO] [49/50] sub-sub-03/sub-sub-03_ses-20250831T190855_ophys.nwb: OK
+2026-12-18 13:21:05,174 [    INFO] [50/50] sub-sub-08/sub-sub-08_ses-20250831T190903_ophys.nwb: OK
+2026-12-18 13:21:06,665 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 50
+By severity:
+  INFO: 50
+By validator:
+  dandi: 50
+By standard:
+  DANDI-LAYOUT: 50
+2026-12-18 13:21:06,665 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.18-13.20.36Z-3789.log
+2026-12-18 13:21:07,360 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.18-13.21.07Z-16312.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
